@@ -7,7 +7,11 @@ Ein WMS-Layer (Web Map Service Layer) ist eine Schicht in einem Geoinformationss
 
 WMS-Layer sind nützlich für die Einbettung von Karten in Webseiten oder die Integration in GIS-Anwendungen, da sie eine flexible und interoperable Methode zur Kartenvisualisierung bieten.
 
+</br>
+
 #### Ein Beispiel findest du hier: [WMS LGL-BW ALKIS Basis transparent](https://www.geoportal-bw.de/geonetwork/srv/ger/catalog.search#/metadata/d770c19b-85c8-fc00-f439-e17e3d771eb4)
+
+</br>
 
 (1) [Web Map Service Wikipedia](https://de.wikipedia.org/wiki/Web_Map_Service)
 (2) [Anleitung zur Nutzung eines Web Map Service (WMS)](https://www.bezreg-koeln.nrw.de/system/files/media/document/file/geobasis_webdienste_anleitung_wms.pdf)
