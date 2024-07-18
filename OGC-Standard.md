@@ -1,4 +1,4 @@
-## # Was ist ein OGC Standard
+## Was ist ein OGC Standard
 OGC-Standards sind eine Reihe von frei verfügbaren Spezifikationen, die vom Open Geospatial Consortium (OGC) entwickelt wurden. Sie dienen dazu, die Interoperabilität zwischen verschiedenen geospatialen Datenverarbeitungssystemen zu gewährleisten¹. Die Standards decken verschiedene Aspekte der geospatialen Informationsverarbeitung ab, darunter:
 
 Datenkodierung: Festlegung, wie geospatiale Daten strukturiert und gespeichert werden sollen.
